@@ -1,0 +1,36 @@
+# Dependensi PHP dan Node.js (jika digunakan)
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+
+# Variabel lingkungan dan konfigurasi sensitif
+.env
+.env.*
+!.env.example
+config/database.local.php
+*.pem
+*.key
+
+# Log, cache, dan file sementara
+logs/
+*.log
+cache/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Ekspor basis data lokal dan unggahan pengguna
+*.sql
+*.sqlite
+*.db
+uploads/
+storage/
+
+# Konfigurasi editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
