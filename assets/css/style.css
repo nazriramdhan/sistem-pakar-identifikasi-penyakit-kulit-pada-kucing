@@ -1,0 +1,553 @@
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+    margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+body {
+    /* 4. Increase line-height */
+    line-height: 1.5;
+    /* 5. Improve text rendering */
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+}
+
+/*
+10. Create a root stacking context
+*/
+#root,
+#__next {
+    isolation: isolate;
+}
+
+/*font poppins untuk judul*/
+/*font inter untuk isi konten*/
+
+.background-home {
+    background-image: url("../bg-kucing 2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: "inter", sans-serif;
+}
+
+.gradasi {
+    background: linear-gradient(to top, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0));
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box-logo {
+    margin-right: auto;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.box-logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+}
+
+.box-logo p {
+    color: white;
+    font-size: larger;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    gap: 25px;
+}
+
+li,
+a {
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+    font-size: large;
+    transition: all 0.3s ease;
+    padding: 5px;
+    border-radius: 15px;
+}
+
+li:hover {
+    cursor: pointer;
+    background: #52796F;
+}
+
+
+.box-home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    text-align: center;
+}
+
+.judul-home {
+    color: white;
+    font-family: "poppins", sans-serif;
+    margin-bottom: 10px;
+}
+
+.sub-judul {
+    color: white;
+    font-size: large;
+    line-height: 1.2;
+}
+
+.tooltip {
+    position: relative;
+    cursor: help;
+    text-decoration: underline;
+}
+
+.tooltip::after {
+    content: attr(data-info);
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #354F52;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    width: 180px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.tooltip:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+.button {
+    background-color: #354F52;
+    border-radius: 15px;
+    padding: 10px;
+    color: white;
+    margin-top: 20px;
+    border: 1px solid black;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    cursor: pointer;
+    background-color: #52796F;
+}
+
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 34.5vh;
+}
+
+footer p {
+    color: white;
+}
+
+/* style untuk konsultasi.php*/
+.header-konsul {
+    background-color: #1C2922;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.background-konsultasi {
+    background-color: #121B17;
+    font-family: "inter", sans-serif;
+}
+
+.box-konsultasi {
+    margin: 25px;
+}
+
+.text-konsultasi {
+    margin-left: 25px;
+    margin-top: 25px;
+    line-height: 1.3;
+    color: white;
+}
+
+.text-konsultasi h1 {
+    font-family: "poppins", sans-serif;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.container-input {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.data-diri {
+    margin-top: 25px;
+    margin-left: 25px;
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    background-color: #1C2922;
+    border: solid 2px black;
+}
+
+.judul-data {
+    font-family: "poppins", sans-serif;
+    line-height: 2;
+}
+
+/* Nama dan umur bersebelahan */
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+/* Input nama dan umur */
+.form-group input[type="text"] {
+    padding: 5px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 1px solid #52796F;
+    padding-left: 10px;
+}
+
+.form-group input[type="number"] {
+    padding: 5px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 1px solid #52796F;
+    padding-left: 10px;
+}
+
+/* Pilihan jenis kelamin */
+.gender-option {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.gender-option label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    border-radius: 10px;
+    padding: 3px;
+    cursor: pointer;
+}
+
+.gender-option label:hover {
+    background-color: #52796F;
+}
+
+.data-kucing {
+    margin-top: 10px;
+    margin-left: 25px;
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    background-color: #1C2922;
+    border: solid 2px black;
+
+}
+
+.box-gejala {
+    margin-top: 10px;
+    margin-left: 25px;
+    border-radius: 15px;
+    padding: 20px;
+    color: white;
+    background-color: #1C2922;
+    border: solid 2px black;
+}
+
+.text-gejala {
+    margin-bottom: 20px;
+}
+
+.gejala {
+    margin-bottom: 18px;
+}
+
+.tingkat {
+    display: none;
+    margin: 10px 0 0 25px;
+    padding: 12px;
+    background: #52796F;
+    border-radius: 8px;
+}
+
+.tingkat label {
+    display: block;
+    margin: 8px 0;
+}
+
+.card-ringkasan {
+    position: sticky;
+    z-index: 888;
+    background-color: #1C2922;
+    padding: 25px;
+    color: white;
+    border-radius: 15px;
+    margin: 25px 25px;
+    border: solid 2px black;
+}
+
+/* Tempel di paling bawah style.css.
+   Pastikan .card-ringkasan sebelumnya sudah ditutup dengan } */
+.card-ringkasan {
+    top: 100px;
+}
+
+#ringkasan-gejala {
+    padding-left: 18px;
+    margin-top: 6px;
+}
+
+.card-ringkasan h6 {
+    margin: 16px 0 4px;
+    font-size: 14px;
+}
+
+.judul-card {
+    font-family: "poppins", sans-serif;
+    font-size: 1.5em;
+}
+
+.btn-hasil {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: #52796F;
+    color: white;
+    font: 600 15px "Poppins", sans-serif;
+    cursor: pointer;
+}
+
+.btn-hasil:hover {
+    background-color: #3F6158;
+}
+
+@media (max-width: 768px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .card-ringkasan {
+        position: static;
+    }
+}
+
+/* ===== Konsultasi: ceklis & warna tetap ===== */
+.gender-option label,
+.gejala>label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border: 1px solid #52796F;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+/* sembunyikan bulatan/kotak bawaan, tetap bisa dipakai keyboard */
+.gender-option input,
+.gejala>label input {
+    position: absolute;
+    opacity: 0;
+}
+
+.gender-option label::before,
+.gejala>label::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: center;
+}
+
+.gender-option label:has(input:checked),
+.gejala>label:has(input:checked) {
+    background-color: #52796F;
+}
+
+.gender-option label:has(input:checked)::before,
+.gejala>label:has(input:checked)::before {
+    content: "✓";
+}
+
+.gender-option label:has(input:focus-visible),
+.gejala>label:has(input:focus-visible) {
+    outline: 2px solid white;
+}
+
+/* ===== Halaman hasil ===== */
+.halaman-hasil {
+    margin: 0;
+    background: #1C2922;
+    font-family: "poppins", sans-serif;
+    color: white;
+}
+
+.card-hasil {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 20px;
+    background: #121B17;
+    border: 1px solid white;
+    border-radius: 12px;
+}
+
+.hasil-atas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #DDDBEA;
+}
+
+.hasil-atas h1 {
+    margin: 6px 0;
+    font: 600 28px "Lora", serif;
+}
+
+.hasil-label {
+    margin: 0;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hasil-info {
+    margin: 0;
+    color: white;
+    font-size: 13px;
+}
+
+.btn-ubah {
+    padding: 10px 18px;
+    background: #52796F;
+    border: 1px solid black;
+    border-radius: 999px;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.hasil-gejala {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    font-size: 13px;
+}
+
+.chip {
+    padding: 4px 12px;
+    background: #52796F;
+    border-radius: 999px;
+    font-weight: 700;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .card-hasil {
+        margin: 16px;
+    }
+}
