@@ -31,8 +31,11 @@
             <main>
                 <section id="index.php" class="box-home">
                     <h1 class="judul-home">Sistem Pakar</h1>
-                    <p class="sub-judul">Identifikasi Gangguan Kulit pada Kucing Menggunakan<br> <span class="tooltip" data-info="adalah metode penjumlahan berbobot untuk Sistem Pendukung Keputusan (SPK) yang mencari peringkat alternatif terbaik berdasarkan banyak kriteria.">Simple Additive Weighting (SAW)</span></p>
-                    <input class="button" type="submit" value="Mulai Konsultasi">
+                    <p class="sub-judul">Identifikasi Gangguan Kulit pada Kucing Menggunakan<br> <span class="tooltip" data-info="adalah metode multi-kriteria 
+                        yang menilai alternatif berdasarkan jarak alternatif tersebut ke solusi ideal positif dan negatif. ">Technical Reference for Others by Similarity to Ideal Solution (TOPSIS)</span></p>
+                    <form action="konsultasi.php" method="GET">
+                        <input class="button" type="submit" value="Mulai Konsultasi">
+                    </form>
                 </section>
             </main>
             <footer>
