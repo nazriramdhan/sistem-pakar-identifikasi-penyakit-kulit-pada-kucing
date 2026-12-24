@@ -228,6 +228,10 @@ footer p {
 .background-konsultasi {
     background-color: #121B17;
     font-family: "inter", sans-serif;
+    margin: 0;
+    min-height: 100dvh;
+    min-height: 100vh;
+    display: flow-root;
 }
 
 .box-konsultasi {
@@ -335,7 +339,6 @@ footer p {
     color: white;
     background-color: #1C2922;
     border: solid 2px black;
-
 }
 
 .box-gejala {
@@ -380,8 +383,6 @@ footer p {
     border: solid 2px black;
 }
 
-/* Tempel di paling bawah style.css.
-   Pastikan .card-ringkasan sebelumnya sudah ditutup dengan } */
 .card-ringkasan {
     top: 100px;
 }
@@ -427,7 +428,6 @@ footer p {
     }
 }
 
-/* ===== Konsultasi: ceklis & warna tetap ===== */
 .gender-option label,
 .gejala>label {
     display: inline-flex;
@@ -439,7 +439,6 @@ footer p {
     cursor: pointer;
 }
 
-/* sembunyikan bulatan/kotak bawaan, tetap bisa dipakai keyboard */
 .gender-option input,
 .gejala>label input {
     position: absolute;
@@ -473,7 +472,7 @@ footer p {
     outline: 2px solid white;
 }
 
-/* ===== Halaman hasil ===== */
+/* Halaman hasil */
 .halaman-hasil {
     margin: 0;
     background: #1C2922;
@@ -502,7 +501,7 @@ footer p {
 
 .hasil-atas h1 {
     margin: 6px 0;
-    font: 600 28px "Lora", serif;
+    font: 600 28px "poppins", serif;
 }
 
 .hasil-label {

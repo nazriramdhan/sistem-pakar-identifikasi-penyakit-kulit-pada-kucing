@@ -80,47 +80,47 @@
                             <h2 class="judul-data">3. Daftar Gejala</h2>
                             <p class="teks-gejala">Pilih gejala yang ada</p>
                             <div class="gejala">
-                                <label><input type="checkbox" name="gejala[]" value="G01" data-nama="Kerontokan-Bulu"> Kerontokan bulu (Alopecia)</label>
+                                <label><input type="checkbox" name="gejala[]" value="G01" data-nama="Kerontokan Bulu"> Kerontokan bulu (Alopecia)</label>
                                 <div class="tingkat">
                                     <p>Tingkat keparahan:</p>
                                     <label><input type="radio" name="tingkat[G01]" value="1"> Sangat Rendah</label>
                                     <label><input type="radio" name="tingkat[G01]" value="2"> Rendah</label>
                                     <label><input type="radio" name="tingkat[G01]" value="3"> Sedang</label>
                                     <label><input type="radio" name="tingkat[G01]" value="4"> Tinggi</label>
-                                    <label><input type="radio" name="tingkat[G01]" value="4"> Sangat Tinggi</label>
+                                    <label><input type="radio" name="tingkat[G01]" value="5"> Sangat Tinggi</label>
                                 </div>
                             </div>
                             <div class="gejala">
-                                <label><input type="checkbox" name="gejala[]" value="G02" data-nama="Rasa-Gatal"> Rasa Gatal (Pruritus)</label>
+                                <label><input type="checkbox" name="gejala[]" value="G02" data-nama="Rasa Gatal"> Rasa Gatal (Pruritus)</label>
                                 <div class="tingkat">
                                     <p>Tingkat keparahan:</p>
                                     <label><input type="radio" name="tingkat[G02]" value="1"> Sangat Rendah</label>
                                     <label><input type="radio" name="tingkat[G02]" value="2"> Rendah</label>
                                     <label><input type="radio" name="tingkat[G02]" value="3"> Sedang</label>
                                     <label><input type="radio" name="tingkat[G02]" value="4"> Tinggi</label>
-                                    <label><input type="radio" name="tingkat[G02]" value="4"> Sangat Tinggi</label>
+                                    <label><input type="radio" name="tingkat[G02]" value="5"> Sangat Tinggi</label>
                                 </div>
                             </div>
                             <div class="gejala">
-                                <label><input type="checkbox" name="gejala[]" value="G03" data-nama="Benjolan-Kecil"> Benjolan Kecil (Papula)</label>
+                                <label><input type="checkbox" name="gejala[]" value="G03" data-nama="Benjolan Kecil"> Benjolan Kecil (Papula)</label>
                                 <div class="tingkat">
                                     <p>Tingkat keparahan:</p>
                                     <label><input type="radio" name="tingkat[G03]" value="1"> Sangat Rendah</label>
                                     <label><input type="radio" name="tingkat[G03]" value="2"> Rendah</label>
                                     <label><input type="radio" name="tingkat[G03]" value="3"> Sedang</label>
                                     <label><input type="radio" name="tingkat[G03]" value="4"> Tinggi</label>
-                                    <label><input type="radio" name="tingkat[G03]" value="4"> Sangat Tinggi</label>
+                                    <label><input type="radio" name="tingkat[G03]" value="5"> Sangat Tinggi</label>
                                 </div>
                             </div>
                             <div class="gejala">
-                                <label><input type="checkbox" name="gejala[]" value="G04" data-nama="Penebalan-Kulit"> Penebalan Kulit (Hiperkeratosis)</label>
+                                <label><input type="checkbox" name="gejala[]" value="G04" data-nama="Penebalan Kulit"> Penebalan Kulit (Hiperkeratosis)</label>
                                 <div class="tingkat">
                                     <p>Tingkat keparahan:</p>
                                     <label><input type="radio" name="tingkat[G04]" value="1"> Sangat Rendah</label>
                                     <label><input type="radio" name="tingkat[G04]" value="2"> Rendah</label>
                                     <label><input type="radio" name="tingkat[G04]" value="3"> Sedang</label>
                                     <label><input type="radio" name="tingkat[G04]" value="4"> Tinggi</label>
-                                    <label><input type="radio" name="tingkat[G04]" value="4"> Sangat Tinggi</label>
+                                    <label><input type="radio" name="tingkat[G04]" value="5"> Sangat Tinggi</label>
                                 </div>
                             </div>
                             <div class="gejala">
@@ -131,29 +131,29 @@
                                     <label><input type="radio" name="tingkat[G05]" value="2"> Rendah</label>
                                     <label><input type="radio" name="tingkat[G05]" value="3"> Sedang</label>
                                     <label><input type="radio" name="tingkat[G05]" value="4"> Tinggi</label>
-                                    <label><input type="radio" name="tingkat[G05]" value="4"> Sangat Tinggi</label>
+                                    <label><input type="radio" name="tingkat[G05]" value="5"> Sangat Tinggi</label>
                                 </div>
                             </div>
                             <div class="gejala">
-                                <label><input type="checkbox" name="gejala[]" value="G06" data-nama="Kerak-Kulit"> Kerak Kulit (Kusta)</label>
+                                <label><input type="checkbox" name="gejala[]" value="G06" data-nama="Kerak Kulit"> Kerak Kulit (Kusta)</label>
                                 <div class="tingkat">
                                     <p>Tingkat keparahan:</p>
                                     <label><input type="radio" name="tingkat[G06]" value="1"> Sangat Rendah</label>
                                     <label><input type="radio" name="tingkat[G06]" value="2"> Rendah</label>
                                     <label><input type="radio" name="tingkat[G06]" value="3"> Sedang</label>
                                     <label><input type="radio" name="tingkat[G06]" value="4"> Tinggi</label>
-                                    <label><input type="radio" name="tingkat[G06]" value="4"> Sangat Tinggi</label>
+                                    <label><input type="radio" name="tingkat[G06]" value="5"> Sangat Tinggi</label>
                                 </div>
                             </div>
                             <div class="gejala">
-                                <label><input type="checkbox" name="gejala[]" value="G07" data-nama="Kulit-Bersisik"> Kulit Bersisik (Scale)</label>
+                                <label><input type="checkbox" name="gejala[]" value="G07" data-nama="Kulit Bersisik"> Kulit Bersisik (Scale)</label>
                                 <div class="tingkat">
                                     <p>Tingkat keparahan:</p>
                                     <label><input type="radio" name="tingkat[G07]" value="1"> Sangat Rendah</label>
                                     <label><input type="radio" name="tingkat[G07]" value="2"> Rendah</label>
                                     <label><input type="radio" name="tingkat[G07]" value="3"> Sedang</label>
                                     <label><input type="radio" name="tingkat[G07]" value="4"> Tinggi</label>
-                                    <label><input type="radio" name="tingkat[G07]" value="4"> Sangat Tinggi</label>
+                                    <label><input type="radio" name="tingkat[G07]" value="5"> Sangat Tinggi</label>
                                 </div>
                             </div>
                         </div>
